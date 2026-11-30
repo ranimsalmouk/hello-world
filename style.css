@@ -1,0 +1,266 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f0ff;
+    color: #29213d;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #5b21b6, #9333ea);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #eadcff;
+    font-size: 15px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #24143d;
+    padding: 18px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d8a5ff;
+}
+
+/* MAIN */
+main {
+    width: 100%;
+    padding: 45px 20px;
+}
+
+/* GENERATOR SECTION */
+#generator {
+    background: white;
+    max-width: 430px;
+    margin: 0 auto 55px;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(91, 33, 182, 0.12);
+    border: 1px solid #e5d5ff;
+}
+
+#generator h2 {
+    text-align: center;
+    color: #6b21a8;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+#generator > p {
+    text-align: center;
+    color: #888;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* PASSWORD BOX */
+.password-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#password {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c9a8f5;
+    background: #f8f3ff;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #4c1d95;
+}
+
+#password:focus {
+    outline: 2px solid #a855f7;
+}
+
+/* BUTTONS */
+button {
+    background: linear-gradient(135deg, #9333ea, #6b21a8);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(147, 51, 234, 0.3);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#copy {
+    width: 100%;
+}
+
+/* LENGTH */
+.length-box {
+    margin-bottom: 25px;
+}
+
+.length-box label {
+    display: block;
+    margin-bottom: 12px;
+    color: #4c1d95;
+    font-weight: 600;
+}
+
+#length {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9a8f5;
+    border-radius: 9px;
+    background: #f8f3ff;
+    font-size: 15px;
+}
+
+/* OPTIONS */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.options div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.options input {
+    width: 17px;
+    height: 17px;
+    accent-color: #9333ea;
+    cursor: pointer;
+}
+
+.options label {
+    color: #51436a;
+    font-size: 14px;
+}
+
+/* GENERATE BUTTON */
+#generate {
+    width: 100%;
+    margin-top: 30px;
+    padding: 16px;
+    font-size: 16px;
+}
+
+/* MESSAGE */
+#message {
+    margin-top: 18px;
+    text-align: center;
+    color: #16a36a;
+    font-size: 14px;
+}
+
+/* ABOUT SECTION */
+#about {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 35px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(91, 33, 182, 0.08);
+}
+
+#about h2 {
+    color: #6b21a8;
+    margin-bottom: 15px;
+}
+
+#about p {
+    color: #777;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    background: #24143d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d8c5ed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    #generator {
+        padding: 25px 20px;
+    }
+
+    #about {
+        padding: 25px 18px;
+    }
+}
+
+
+
